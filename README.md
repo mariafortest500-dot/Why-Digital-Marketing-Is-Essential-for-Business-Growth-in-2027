@@ -116,5 +116,3 @@ As the digital landscape continues to evolve in 2027, businesses that invest in 
 Ready to grow your business online?
 
 Connect with MKR Techsoft and explore digital marketing solutions that help your business move forward.
-
-Website: https://www.mkrtechsoft.com/
